@@ -48,3 +48,21 @@ id = "nSIp8JqBTNBL8R40HXIwe"
 uri = "file://artifacts/glowbarrier/public/images/set_acne_skin.png"
 type = "image"
 title = "Minimal tube near clear skin"
+
+[[generated]]
+id = "uGc3F8naisu4diaqJQ_SA"
+uri = "file://artifacts/glowbarrier/public/images/hero_protagonist.png"
+type = "image"
+title = "Hero beauty campaign protagonist"
+
+[[generated]]
+id = "lAmxV5AbH-7GdaOeQrWV8"
+uri = "file://artifacts/glowbarrier/public/images/barrier_set_group.png"
+type = "image"
+title = "Barrier product set flat lay"
+
+[[generated]]
+id = "Fxi8XaA0Bo0SavT5FMBpI"
+uri = "file://artifacts/glowbarrier/public/images/final_cta_protagonist.png"
+type = "image"
+title = "Final CTA beauty portrait"

@@ -1,0 +1,117 @@
+Revise the GlowBarrier Skincare landing page and improve the overall design to make it feel more premium, luxurious, modern, and realistic like an actual skincare brand website instead of a slide presentation. The website should feel editorial, emotionally calming, conversion-focused, and visually premium while maintaining a luxury ecommerce skincare aesthetic designed for high-intent Google Search Ads traffic.
+
+The landing page flow should follow this exact structure:
+Hero section with protagonist image and headline → subheadline → immediate ecommerce bundle shopping section for Ad Group 1 (Barrier Repair Set) → supporting skin concern/product sections for Dry & Sensitive and Acne & Irritated skin → quiz section → testimonials/social proof → final emotional CTA section → footer.
+
+For the hero section, the headline should appear integrated with the image instead of beside it. The hero should take almost the full first screen and should not contain floating product bottles next to the text. Use a full-face protagonist image with radiant glowing skin, soft happy/ecstatic expression, and premium editorial beauty campaign styling. The protagonist should hold the GlowBarrier product naturally. The image should feel cinematic, emotional, luxurious, and realistic. Use diverse skin tones naturally, especially brown skin tones, while avoiding generic stock-photo poses or unrealistic beauty imagery.
+
+Headline:
+“Repair Your Skin Barrier Without The Guesswork”
+
+Immediately after the image, place the subheadline:
+“Personalized barrier-support skincare designed for stressed, dry, sensitive, and over-exfoliated skin.”
+
+Directly after the hero section, add an immediate premium ecommerce shopping section focused on the main Ad Group 1 product set. This should feel like a luxury skincare ecommerce module because users from Google Ads with high purchase intent should immediately see the product they searched for.
+
+This featured section should showcase the GlowBarrier Barrier Repair Set including:
+
+Gentle Cleanser
+Calming Serum
+Ceramide Moisturizer
+
+The products should appear as grouped skincare sets instead of isolated floating products. Use realistic GlowBarrier packaging with elegant frosted transparent bottles, premium typography, ingredient subtitles, volume information, soft shadows, skincare textures, and realistic ecommerce styling.
+
+Include:
+Barrier Repair Set — From €79
+
+Benefits:
+
+Ceramides + Panthenol
+Supports stressed skin
+Simplified 3-step routine
+
+CTA:
+“Add To Cart”
+
+Also include realistic ecommerce details such as:
+
+Gentle Cleanser — 120ml
+Calming Serum — 30ml
+Ceramide Moisturizer — 50ml
+
+All packaging must clearly display the brand name “GlowBarrier.” Do not use placeholder branding or unfinished packaging.
+
+After the ecommerce bundle section, add CTA buttons:
+
+Shop Sets
+Find My Match
+
+Then continue into the “Does Your Skin Feel Stressed?” section. The current version looks too flat and presentation-like, so redesign this section using layered editorial cards, premium shadows, asymmetrical layouts, close-up skin imagery, and more visual depth. Avoid simple rectangular slide-style blocks.
+
+The three sections should represent:
+
+Damaged Barrier
+Dry & Sensitive
+Acne & Irritated
+
+Each section should feel emotional, premium, and visually immersive.
+
+For the Dry & Sensitive and Acne & Irritated sections, show complete skincare bundles instead of single isolated products. Combine grouped product photography with serum textures, skincare application imagery, protagonist interaction, and luxury skincare visuals.
+
+Add a premium “Hero Ingredients” section instead of long scientific ingredient lists.
+
+Include:
+
+Ceramides — supports skin barrier
+Panthenol — calming hydration
+Glycerin — moisture retention
+Niacinamide — helps support skin balance
+
+Also add a simple “How To Use” section:
+
+Cleanse
+Apply serum
+Moisturize
+
+Include a “Why This Set Works” section explaining that the products support stressed skin, simplify skincare routines, reduce product layering confusion, and are designed for sensitive skin support.
+
+The quiz section should feel elegant, soft, and supportive rather than overly sales-focused. Position it as:
+“Need help finding your match?”
+
+The customer review section should avoid unrealistic claims like “800+ reviews” because the brand is new. Instead use softer premium trust messaging such as:
+
+“Early favorites from our growing community”
+“Loved by skincare minimalists”
+“Designed for calmer skin days”
+
+Testimonials should feel subtle, premium, emotionally believable, and editorial.
+
+At the end of the page, add a warm emotional final CTA section with a smiling protagonist image and warm neutral background tones. Overlay the text:
+“Support Your Skin Barrier With A Simpler Routine”
+
+CTA buttons:
+
+Shop Bundles
+Take The Skin Quiz
+
+The footer should include:
+
+Contact Us
+support@glowbarrier.com
+Instagram
+FAQ
+Shipping & Returns
+Ingredient Transparency
+Privacy Policy
+
+Also include premium trust badges/icons:
+
+Vegan Friendly
+Cruelty Free
+Fragrance-Free Options
+Dermatologist-Tested
+Non-Comedogenic
+Free Shipping Over €50
+30-Day Returns
+
+The final design should feel like a premium luxury skincare campaign blended with a modern high-converting ecommerce experience with warm beige, cream, brown, and neutral tones, premium typography, strong whitespace, emotional imagery, and realistic skincare branding.
