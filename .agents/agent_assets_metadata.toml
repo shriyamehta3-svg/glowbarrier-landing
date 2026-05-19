@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "FIe4v13o-DtVKz_gHH-Zl"
+uri = "file://artifacts/glowbarrier/public/images/hero.png"
+type = "image"
+title = "Hero skincare bottles Scandinavian style"
+
+[[generated]]
+id = "RmLYdl2jgj3r4HvGptwaq"
+uri = "file://artifacts/glowbarrier/public/images/set-barrier.png"
+type = "image"
+title = "Barrier repair set products"
+
+[[generated]]
+id = "NE4dvYWdTkckk2AEx8_lx"
+uri = "file://artifacts/glowbarrier/public/images/set-dry.png"
+type = "image"
+title = "Dry sensitive skin set"
+
+[[generated]]
+id = "1Y3R5lvLb-IjirkvXvGsS"
+uri = "file://artifacts/glowbarrier/public/images/set-acne.png"
+type = "image"
+title = "Acne irritated skin set"
