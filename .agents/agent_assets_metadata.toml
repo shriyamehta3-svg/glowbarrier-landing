@@ -24,3 +24,27 @@ id = "1Y3R5lvLb-IjirkvXvGsS"
 uri = "file://artifacts/glowbarrier/public/images/set-acne.png"
 type = "image"
 title = "Acne irritated skin set"
+
+[[generated]]
+id = "OqGKCqI5NvmsMUs_IIfhs"
+uri = "file://artifacts/glowbarrier/public/images/hero_editorial.png"
+type = "image"
+title = "Editorial hero healthy luminous skin"
+
+[[generated]]
+id = "lyI-Hw6w_bHpUu9xk2wej"
+uri = "file://artifacts/glowbarrier/public/images/set_barrier_skin.png"
+type = "image"
+title = "Dropper bottle near glowing skin"
+
+[[generated]]
+id = "9huGgKf9iDeSXZ6eXy2jy"
+uri = "file://artifacts/glowbarrier/public/images/set_dry_skin.png"
+type = "image"
+title = "Cream pump bottle next to hand"
+
+[[generated]]
+id = "nSIp8JqBTNBL8R40HXIwe"
+uri = "file://artifacts/glowbarrier/public/images/set_acne_skin.png"
+type = "image"
+title = "Minimal tube near clear skin"

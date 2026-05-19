@@ -1,0 +1,207 @@
+Revise the GlowBarrier Skincare landing page into a more premium, editorial-style skincare ecommerce experience inspired by modern luxury Korean and Scandinavian skincare brands.
+
+The current version feels too product-heavy and generic. The revised version should feel more human, emotional, premium, and fashion-editorial inspired while still staying conversion-focused for Google Search Ads traffic.
+
+IMPORTANT DESIGN DIRECTION:
+
+The page should prioritize:
+
+human faces and skin-first visuals
+premium beauty campaign aesthetic
+emotional storytelling
+clean luxury skincare branding
+modern editorial layout
+warm neutral palette
+strong whitespace
+mobile-first conversion UX
+
+Avoid making the page look like a generic ecommerce product catalog.
+
+COLOR PALETTE:
+Use:
+
+warm beige
+cream
+mocha brown
+soft sand
+muted caramel
+off-white
+warm nude tones
+
+The overall aesthetic should feel:
+
+premium
+calm
+soft
+minimal
+expensive
+skin-focused
+
+HERO SECTION CHANGES:
+
+The hero section should occupy almost the full first screen.
+
+IMPORTANT:
+Do NOT place product bottles next to the headline.
+
+Instead structure it like this:
+
+Large centered headline first
+Large premium editorial image underneath
+Subheadline below image
+CTA buttons after subheadline
+
+The hero should feel cinematic and emotional.
+
+HERO HEADLINE:
+“Repair Your Skin Barrier Without The Guesswork”
+
+Alternative styling can emphasize:
+“Personalized Skincare For Stressed Skin”
+
+HERO IMAGE DIRECTION:
+
+Use a premium protagonist-focused image instead of product-focused visuals.
+
+The hero image should feature:
+
+close-up skin shots
+healthy glowing skin
+luxury skincare campaign aesthetic
+soft lighting
+natural texture
+emotional calmness
+diversity in models
+
+Include diversity naturally:
+
+brown skin
+Black skin
+East Asian skin
+white skin
+
+Models should look:
+
+real
+premium
+clean
+naturally beautiful
+minimal makeup
+hydrated skin
+modern skincare campaign style
+
+Avoid:
+
+stock-photo smiles
+over-posed beauty shots
+unrealistic glass skin
+cluttered backgrounds
+
+The page should visually feel like:
+
+Rhode
+Aesop
+Laneige
+Summer Fridays
+Byoma
+Glossier editorial campaigns
+
+PRODUCT IMAGE DIRECTION:
+
+For supporting sections:
+
+combine product shots with skin visuals
+show serum texture on skin
+serum dropper close-ups
+cream texture photography
+skincare application moments
+human interaction with product
+
+Avoid:
+
+isolated floating product renders everywhere
+generic ecommerce mockups
+
+IMPORTANT BRANDING FIX:
+
+All product bottles, tubes, and packaging must display the brand name:
+“GlowBarrier”
+
+No placeholder or unrelated branding should appear on any product packaging.
+
+Typography on products should feel:
+
+minimal
+premium
+modern skincare aesthetic
+
+SECTION IMPROVEMENTS:
+
+PRODUCT SET SECTION:
+For each skin concern section:
+
+show one protagonist image + one product grouping
+make product cards feel editorial, not marketplace-style
+
+Each product section should include:
+
+skin concern
+emotional pain point
+ingredients
+CTA
+subtle reviews
+
+TRUST SIGNAL SECTION:
+Add a premium trust/footer bar including:
+
+Vegan Friendly
+Cruelty Free
+Fragrance-Free Options
+Dermatologist-Tested
+Non-Comedogenic
+Free Shipping Over €50
+30-Day Returns
+
+Use elegant icons and premium spacing.
+
+QUIZ SECTION:
+The quiz should feel:
+
+soft
+guided
+luxurious
+non-salesy
+
+Position it as:
+“Need help finding your match?”
+
+instead of aggressive conversion copy.
+
+LAYOUT STYLE:
+Use:
+
+large typography
+oversized spacing
+editorial composition
+asymmetrical image placement
+premium white space
+luxury beauty campaign feel
+
+The page should feel emotionally calming and premium while still optimized for conversions.
+
+UX REQUIREMENTS:
+
+sticky mobile CTA
+high contrast buttons
+clean navigation
+smooth scrolling
+optimized mobile responsiveness
+fast-loading visual hierarchy
+
+The landing page should still maintain:
+
+strong Google Ads message match
+clear conversion paths
+purchase-focused CTA
+optional quiz flow
+product segmentation by skin concern
