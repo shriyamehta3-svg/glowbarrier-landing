@@ -58,10 +58,10 @@ export default function Home() {
   };
 
   const singleProducts = [
-    { name: "Gentle Cleanser", subtitle: "Barrier-safe daily cleanse", volume: "120ml", price: 28, tag: "Cleanser" },
-    { name: "Calming Serum", subtitle: "Ceramide + panthenol concentrate", volume: "30ml", price: 38, tag: "Serum" },
-    { name: "Ceramide Moisturizer", subtitle: "Rich barrier-repair cream", volume: "50ml", price: 34, tag: "Moisturizer" },
-    { name: "Niacinamide Serum", subtitle: "Balancing + pore-support serum", volume: "30ml", price: 35, tag: "Serum" },
+    { name: "Gentle Cleanser", subtitle: "Barrier-safe daily cleanse", volume: "120ml", price: 28, tag: "Cleanser", image: "/images/single_cleanser.png" },
+    { name: "Calming Serum", subtitle: "Ceramide + panthenol concentrate", volume: "30ml", price: 38, tag: "Serum", image: "/images/single_serum_calming.png" },
+    { name: "Ceramide Moisturizer", subtitle: "Rich barrier-repair cream", volume: "50ml", price: 34, tag: "Moisturizer", image: "/images/single_moisturizer.png" },
+    { name: "Niacinamide Serum", subtitle: "Balancing + pore-support serum", volume: "30ml", price: 35, tag: "Serum", image: "/images/single_serum_niacinamide.png" },
   ];
 
   return (
@@ -421,35 +421,36 @@ export default function Home() {
             </div>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {singleProducts.map((product, i) => (
-              <motion.div
-                key={product.name}
-                initial="hidden" whileInView="visible" viewport={{ once: true }}
-                variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { delay: i * 0.1, duration: 0.7 } } }}
-              >
-                <div className="bg-background rounded-2xl p-8 shadow-sm border border-border/40 hover:shadow-md transition-shadow h-full flex flex-col" data-testid={`card-single-product-${i}`}>
-                  <div className="w-full aspect-square bg-muted/40 rounded-xl mb-6 flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="w-12 h-20 bg-primary/15 rounded-lg mx-auto mb-2 flex items-center justify-center">
-                        <Droplet className="w-5 h-5 text-primary/60" strokeWidth={1.5} />
-                      </div>
-                      <span className="text-[10px] uppercase tracking-widest text-muted-foreground">GlowBarrier</span>
+          {/* Auto-scrolling product carousel */}
+          <div className="overflow-hidden -mx-6">
+            <div className="flex animate-marquee-products" style={{ width: "max-content" }}>
+              {[...singleProducts, ...singleProducts].map((product, i) => (
+                <div
+                  key={`${product.name}-${i}`}
+                  className="w-72 shrink-0 mx-3 bg-background rounded-2xl shadow-sm border border-border/40 hover:shadow-md transition-shadow flex flex-col overflow-hidden group"
+                  data-testid={i < singleProducts.length ? `card-single-product-${i}` : undefined}
+                >
+                  <div className="w-full aspect-[3/4] bg-muted/30 overflow-hidden">
+                    <img
+                      src={product.image}
+                      alt={product.name}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    />
+                  </div>
+                  <div className="p-6 flex flex-col flex-1">
+                    <span className="text-[10px] uppercase tracking-widest text-muted-foreground mb-1">{product.tag} · {product.volume}</span>
+                    <h4 className="font-serif text-xl text-foreground mb-1">{product.name}</h4>
+                    <p className="text-sm text-muted-foreground mb-4 flex-1">{product.subtitle}</p>
+                    <div className="flex items-center justify-between pt-4 border-t border-border/40">
+                      <span className="font-serif text-2xl text-foreground">€{product.price}</span>
+                      <Button size="sm" variant="outline" className="rounded-full text-xs h-8 px-4 border-border hover:bg-primary/5">
+                        Add To Cart
+                      </Button>
                     </div>
                   </div>
-                  <span className="text-[10px] uppercase tracking-widest text-muted-foreground mb-2">{product.tag}</span>
-                  <h4 className="font-serif text-xl text-foreground mb-1">{product.name}</h4>
-                  <p className="text-sm text-muted-foreground mb-1">{product.subtitle}</p>
-                  <p className="text-xs text-muted-foreground/70 mb-auto pb-6">{product.volume}</p>
-                  <div className="flex items-center justify-between mt-4 pt-4 border-t border-border/40">
-                    <span className="font-serif text-2xl text-foreground">€{product.price}</span>
-                    <Button size="sm" variant="outline" className="rounded-full text-xs h-8 px-4 border-border hover:bg-primary/5" data-testid={`button-single-${i}`}>
-                      Add To Cart
-                    </Button>
-                  </div>
                 </div>
-              </motion.div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -576,7 +577,10 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
         </div>
         <div className="relative z-10 max-w-3xl mx-auto">
-          <h2 className="font-serif text-[clamp(2.5rem,6vw,5rem)] mb-8 leading-tight text-white">Stop Guessing. Start Healing.</h2>
+          <h2 className="font-serif text-[clamp(2.5rem,6vw,5rem)] mb-8 leading-[1.1] text-white">
+            <span className="block">Stop Guessing.</span>
+            <span className="block">Start Healing.</span>
+          </h2>
           <p className="text-xl text-white/80 mb-12 max-w-2xl mx-auto font-light">Skip the trial-and-error and shop skincare sets designed around your skin concerns.</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button size="lg" className="rounded-full h-14 px-10 text-lg bg-background text-foreground hover:bg-background/90" onClick={() => scrollTo('sets')} data-testid="button-final-shop">

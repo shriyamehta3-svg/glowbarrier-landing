@@ -96,3 +96,21 @@ id = "jX_2e_nf3VMMly-iCLgZQ"
 uri = "file://artifacts/glowbarrier/public/images/set_clarifying.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "uQGn5kGPvUYapJyPL1v48"
+uri = "file://artifacts/glowbarrier/public/images/single_cleanser.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "1P7vK_mKUEf5w9NjaiHry"
+uri = "file://artifacts/glowbarrier/public/images/single_serum_calming.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "oeZPXUBrimJVNGtp2Yh4f"
+uri = "file://artifacts/glowbarrier/public/images/single_serum_niacinamide.png"
+type = "image"
+title = "generated_image"

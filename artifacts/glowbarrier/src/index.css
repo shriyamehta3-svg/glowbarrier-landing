@@ -233,6 +233,19 @@
   animation: marquee 28s linear infinite;
 }
 
+@keyframes marquee-products {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee-products {
+  animation: marquee-products 22s linear infinite;
+}
+
+.animate-marquee-products:hover {
+  animation-play-state: paused;
+}
+
 @layer utilities {
   input[type="search"]::-webkit-search-cancel-button {
     @apply hidden;
