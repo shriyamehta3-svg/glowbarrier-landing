@@ -53,7 +53,7 @@ title = "Minimal tube near clear skin"
 id = "uGc3F8naisu4diaqJQ_SA"
 uri = "file://artifacts/glowbarrier/public/images/hero_protagonist.png"
 type = "image"
-title = "Hero beauty campaign protagonist"
+title = "generated_image"
 
 [[generated]]
 id = "lAmxV5AbH-7GdaOeQrWV8"
@@ -66,3 +66,33 @@ id = "Fxi8XaA0Bo0SavT5FMBpI"
 uri = "file://artifacts/glowbarrier/public/images/final_cta_protagonist.png"
 type = "image"
 title = "Final CTA beauty portrait"
+
+[[generated]]
+id = "fDURP9eNKNgZxDLCT1vwh"
+uri = "file://artifacts/glowbarrier/public/images/problem_dry.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "cpstXDA_5GJqYrRmcSEA9"
+uri = "file://artifacts/glowbarrier/public/images/problem_barrier.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "jYfotrOVBnH7zFhVfzGQO"
+uri = "file://artifacts/glowbarrier/public/images/problem_acne.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "mgJXwlfx2_phmVHvbffzH"
+uri = "file://artifacts/glowbarrier/public/images/set_hydration.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "jX_2e_nf3VMMly-iCLgZQ"
+uri = "file://artifacts/glowbarrier/public/images/set_clarifying.png"
+type = "image"
+title = "generated_image"
