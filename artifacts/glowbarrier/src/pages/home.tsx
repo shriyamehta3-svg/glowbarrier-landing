@@ -15,8 +15,7 @@ import {
   Microscope,
   Package,
   RotateCcw,
-  Instagram,
-  ShoppingBag
+  Instagram
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
@@ -51,21 +50,75 @@ export default function Home() {
 
   const stagger = {
     hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: { staggerChildren: 0.15 }
-    }
+    visible: { opacity: 1, transition: { staggerChildren: 0.15 } }
   };
 
-  const singleProducts = [
-    { name: "Gentle Cleanser", subtitle: "Barrier-safe daily cleanse", volume: "120ml", price: 28, tag: "Cleanser", image: "/images/single_cleanser.png" },
-    { name: "Calming Serum", subtitle: "Ceramide + panthenol concentrate", volume: "30ml", price: 38, tag: "Serum", image: "/images/single_serum_calming.png" },
-    { name: "Ceramide Moisturizer", subtitle: "Rich barrier-repair cream", volume: "50ml", price: 34, tag: "Moisturizer", image: "/images/single_moisturizer.png" },
-    { name: "Niacinamide Serum", subtitle: "Balancing + pore-support serum", volume: "30ml", price: 35, tag: "Serum", image: "/images/single_serum_niacinamide.png" },
+  const productSets = [
+    {
+      id: "barrier-repair",
+      tag: "Barrier Repair",
+      name: "The Barrier Repair Set",
+      bestFor: "Damaged skin barrier, redness, and dehydration.",
+      includes: ["Gentle Cleanser", "Calming Serum", "Ceramide Moisturizer"],
+      volumes: ["120ml", "30ml", "50ml"],
+      ingredients: ["Ceramides", "Panthenol", "Glycerin"],
+      price: 79,
+      oldPrice: 99,
+      image: "/images/barrier_set_group.png",
+      reviews: "142",
+      rating: 4.9,
+      whyItWorks: [
+        "Rebuilds and strengthens a compromised skin barrier",
+        "Reduces tightness and irritation after cleansing",
+        "Ceramides and panthenol work together for repair",
+        "Designed for daily use without overloading skin",
+      ],
+    },
+    {
+      id: "dry-sensitive",
+      tag: "Dry & Sensitive",
+      name: "The Hydration Set",
+      bestFor: "Dry, tight, reactive, and flaky skin.",
+      includes: ["Hydrating Cleanser", "Barrier Essence", "Rich Ceramide Cream"],
+      volumes: ["120ml", "30ml", "50ml"],
+      ingredients: ["Ceramides", "Squalane", "Oat Extract"],
+      price: 89,
+      oldPrice: 109,
+      image: "/images/set_hydration.png",
+      reviews: "98",
+      rating: 4.8,
+      whyItWorks: [
+        "Deep hydration for dry, flaky, and reactive skin",
+        "Fragrance-free formula safe for sensitive skin",
+        "Squalane and glycerin lock moisture without heaviness",
+        "Calms redness and discomfort throughout the day",
+      ],
+    },
+    {
+      id: "acne-support",
+      tag: "Acne Support",
+      name: "The Clarifying Set",
+      bestFor: "Acne-prone and over-exfoliated skin needing balance.",
+      includes: ["Purifying Cleanser", "Niacinamide Serum", "Light Gel Cream"],
+      volumes: ["120ml", "30ml", "50ml"],
+      ingredients: ["Panthenol", "Niacinamide", "Centella"],
+      price: 99,
+      oldPrice: 119,
+      image: "/images/set_clarifying.png",
+      reviews: "115",
+      rating: 4.8,
+      whyItWorks: [
+        "Calms active breakouts without stripping skin",
+        "Non-comedogenic — won't block pores",
+        "Niacinamide reduces redness and balances skin tone",
+        "Gentle enough for over-exfoliated and reactive skin",
+      ],
+    },
   ];
 
   return (
     <div className="min-h-screen bg-background font-sans text-foreground selection:bg-primary/20 selection:text-primary">
+
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/30">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
@@ -81,13 +134,13 @@ export default function Home() {
         </div>
       </nav>
 
-      {/* Hero Section */}
+      {/* 1 — Hero */}
       <section className="pt-20 pb-16 w-full flex flex-col items-center">
         <div className="relative w-full h-[85vh] rounded-b-3xl overflow-hidden mb-12 shadow-sm bg-muted/30">
-          <motion.img 
+          <motion.img
             style={{ scale: heroImageScale }}
-            src="/images/hero_protagonist.png" 
-            alt="GlowBarrier Campaign" 
+            src="/images/hero_protagonist.png"
+            alt="GlowBarrier Campaign"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent flex flex-col justify-end p-8 md:p-16 lg:p-24 text-white">
@@ -100,7 +153,7 @@ export default function Home() {
           </div>
         </div>
 
-        <motion.div 
+        <motion.div
           initial="hidden" animate="visible" variants={stagger}
           className="max-w-3xl mx-auto flex flex-col items-center text-center px-4"
         >
@@ -108,8 +161,8 @@ export default function Home() {
             Personalized barrier-support skincare designed for stressed, dry, sensitive, and over-exfoliated skin.
           </motion.p>
           <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center mb-10">
-            <Button size="lg" className="rounded-full text-base h-14 px-10 shadow-md bg-primary text-primary-foreground hover:bg-primary/90" onClick={() => scrollTo('featured-set')} data-testid="button-hero-shop">
-              Shop Barrier Repair Set
+            <Button size="lg" className="rounded-full text-base h-14 px-10 shadow-md bg-primary text-primary-foreground hover:bg-primary/90" onClick={() => scrollTo('sets')} data-testid="button-hero-shop">
+              Shop Skincare Sets
             </Button>
             <Button size="lg" variant="outline" className="rounded-full text-base h-14 px-10 border-border hover:bg-primary/5" onClick={() => setIsQuizOpen(true)} data-testid="button-hero-quiz">
               Take The 30-Second Skin Quiz
@@ -124,87 +177,25 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* Featured Ecommerce Module */}
-      <section id="featured-set" className="py-24 md:py-32 bg-card/50" data-testid="section-featured-set">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-center">
-            <div className="w-full lg:w-[60%]">
-              <div className="rounded-2xl overflow-hidden aspect-[4/3] shadow-lg">
-                <img src="/images/barrier_set_group.png" alt="Barrier Repair Set" className="w-full h-full object-cover" />
-              </div>
-            </div>
-            <div className="w-full lg:w-[40%] flex flex-col items-start">
-              <h2 className="font-serif text-4xl md:text-5xl text-foreground mb-3">Barrier Repair Set</h2>
-              <p className="text-lg text-muted-foreground mb-6">Complete 3-step routine for stressed, damaged skin</p>
-              
-              <div className="flex items-center gap-2 mb-8 pb-8 border-b border-border/60 w-full">
-                <div className="flex text-primary">
-                  {[...Array(5)].map((_, j) => <Star key={j} className="w-4 h-4 fill-current" />)}
-                </div>
-                <span className="text-sm font-medium text-muted-foreground">4.9 (142 reviews)</span>
-              </div>
-
-              <div className="mb-8 w-full">
-                <div className="space-y-4 text-foreground/90">
-                  <div className="flex justify-between items-center text-sm md:text-base border-b border-border/30 pb-2">
-                    <span className="font-medium">Gentle Cleanser</span>
-                    <span className="text-muted-foreground">120ml</span>
-                  </div>
-                  <div className="flex justify-between items-center text-sm md:text-base border-b border-border/30 pb-2">
-                    <span className="font-medium">Calming Serum</span>
-                    <span className="text-muted-foreground">30ml</span>
-                  </div>
-                  <div className="flex justify-between items-center text-sm md:text-base pb-2">
-                    <span className="font-medium">Ceramide Moisturizer</span>
-                    <span className="text-muted-foreground">50ml</span>
-                  </div>
-                </div>
-              </div>
-
-              <div className="flex flex-wrap gap-2 mb-10">
-                <span className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">Ceramides + Panthenol</span>
-                <span className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">Supports stressed skin</span>
-                <span className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">3-step routine</span>
-              </div>
-
-              <div className="flex items-end gap-3 mb-8">
-                <span className="text-4xl font-serif text-foreground">€79</span>
-                <span className="text-lg text-muted-foreground line-through mb-1">€99</span>
-              </div>
-
-              <Button size="lg" className="w-full rounded-full h-14 text-lg font-medium shadow-md bg-foreground text-background hover:bg-foreground/90 mb-4" data-testid="button-add-to-cart">
-                Add To Cart
-              </Button>
-              <p className="text-xs text-center text-muted-foreground w-full mb-8">Free shipping over €50 · 30-day returns</p>
-              
-              <div className="flex justify-between w-full text-sm font-medium">
-                <button onClick={() => scrollTo('sets')} className="text-muted-foreground hover:text-foreground transition-colors">Explore other sets ↓</button>
-                <button onClick={() => setIsQuizOpen(true)} className="text-primary hover:text-primary/80 transition-colors">Find My Match →</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Problem Identification */}
+      {/* 2 — Problem Identification */}
       <section className="py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-6">
-          <motion.div 
+          <motion.div
             initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={fadeInUp}
             className="mb-16 md:mb-24"
           >
             <h2 className="font-serif text-[clamp(2rem,4vw,3.5rem)] leading-tight text-foreground max-w-2xl">Does Your Skin Feel Stressed?</h2>
           </motion.div>
-          
+
           <div className="flex flex-col lg:flex-row gap-6 lg:h-[620px]">
-            {/* First Card - 50% width */}
-            <motion.div 
-              initial="hidden" whileInView="visible" viewport={{ once: true }} variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8 } } }}
+            <motion.div
+              initial="hidden" whileInView="visible" viewport={{ once: true }}
+              variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8 } } }}
               className="w-full lg:w-1/2 h-[420px] lg:h-full"
             >
-              <div 
+              <div
                 className="h-full cursor-pointer group rounded-3xl overflow-hidden relative transition-all hover:shadow-xl"
-                onClick={() => scrollTo('featured-set')}
+                onClick={() => scrollTo('barrier-repair')}
                 data-testid="card-problem-0"
               >
                 <img src="/images/problem_barrier.png" alt="Damaged Skin Barrier" className="w-full h-full object-cover" />
@@ -223,13 +214,13 @@ export default function Home() {
               </div>
             </motion.div>
 
-            {/* Second and Third Cards - stacked right */}
             <div className="w-full lg:w-1/2 flex flex-col gap-6 lg:h-full">
-              <motion.div 
-                initial="hidden" whileInView="visible" viewport={{ once: true }} variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { delay: 0.15, duration: 0.8 } } }}
+              <motion.div
+                initial="hidden" whileInView="visible" viewport={{ once: true }}
+                variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { delay: 0.15, duration: 0.8 } } }}
                 className="h-[300px] lg:h-1/2"
               >
-                <div 
+                <div
                   className="h-full cursor-pointer group rounded-3xl overflow-hidden relative transition-all hover:shadow-xl"
                   onClick={() => scrollTo('dry-sensitive')}
                   data-testid="card-problem-1"
@@ -249,12 +240,13 @@ export default function Home() {
                   </div>
                 </div>
               </motion.div>
-              
-              <motion.div 
-                initial="hidden" whileInView="visible" viewport={{ once: true }} variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { delay: 0.3, duration: 0.8 } } }}
+
+              <motion.div
+                initial="hidden" whileInView="visible" viewport={{ once: true }}
+                variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { delay: 0.3, duration: 0.8 } } }}
                 className="h-[300px] lg:h-1/2"
               >
-                <div 
+                <div
                   className="h-full cursor-pointer group rounded-3xl overflow-hidden relative transition-all hover:shadow-xl"
                   onClick={() => scrollTo('acne-support')}
                   data-testid="card-problem-2"
@@ -279,9 +271,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Product Sets — Hydration + Clarifying only */}
+      {/* 3 — Product Sets */}
       <section id="sets" className="py-24 md:py-32 px-6 max-w-7xl mx-auto">
-        <motion.div 
+        <motion.div
           initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
           className="text-center mb-20 md:mb-32"
         >
@@ -290,37 +282,8 @@ export default function Home() {
         </motion.div>
 
         <div className="space-y-32 md:space-y-48">
-          {[
-            {
-              id: "dry-sensitive",
-              tag: "Dry & Sensitive",
-              name: "The Hydration Set",
-              bestFor: "Dry, tight, reactive, and flaky skin.",
-              includes: ["Hydrating Cleanser", "Barrier Essence", "Rich Ceramide Cream"],
-              volumes: ["120ml", "30ml", "50ml"],
-              ingredients: ["Ceramides", "Squalane", "Oat Extract"],
-              price: 89,
-              oldPrice: 109,
-              image: "/images/set_hydration.png",
-              reviews: "98",
-              rating: 4.8
-            },
-            {
-              id: "acne-support",
-              tag: "Acne Support",
-              name: "The Clarifying Set",
-              bestFor: "Acne-prone and over-exfoliated skin needing balance.",
-              includes: ["Purifying Cleanser", "Niacinamide Serum", "Light Gel Cream"],
-              volumes: ["120ml", "30ml", "50ml"],
-              ingredients: ["Panthenol", "Niacinamide", "Centella"],
-              price: 99,
-              oldPrice: 119,
-              image: "/images/set_clarifying.png",
-              reviews: "115",
-              rating: 4.8
-            }
-          ].map((set, i) => (
-            <motion.div 
+          {productSets.map((set, i) => (
+            <motion.div
               key={set.id} id={set.id}
               initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }}
               variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { duration: 1, ease: [0.16, 1, 0.3, 1] } } }}
@@ -370,7 +333,7 @@ export default function Home() {
                 <div className="py-6 border-y border-border/60">
                   <span className="text-xs uppercase tracking-widest text-muted-foreground block mb-4">Why This Set Works</span>
                   <ul className="space-y-3">
-                    {["Supports stressed skin recovery", "Simplifies your routine to 3 steps", "Reduces product layering confusion", "Formulated for sensitive skin support"].map(item => (
+                    {set.whyItWorks.map(item => (
                       <li key={item} className="text-sm flex items-start gap-2 text-foreground">
                         <CheckCircle className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                         <span>{item}</span>
@@ -404,58 +367,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Also Available Individually */}
-      <section className="py-24 md:py-32 bg-muted/30">
-        <div className="max-w-7xl mx-auto px-6">
-          <motion.div
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="mb-16"
-          >
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-              <div>
-                <span className="text-xs uppercase tracking-[0.15em] font-medium text-muted-foreground block mb-3">Single Products</span>
-                <h2 className="font-serif text-[clamp(2rem,4vw,3rem)] text-foreground">Also Available Individually</h2>
-                <p className="text-muted-foreground mt-3 text-lg">Already have some products? Add exactly what your skin needs.</p>
-              </div>
-              <ShoppingBag className="w-8 h-8 text-primary/30 hidden md:block" strokeWidth={1.2} />
-            </div>
-          </motion.div>
-
-          {/* Auto-scrolling product carousel */}
-          <div className="overflow-hidden -mx-6">
-            <div className="flex animate-marquee-products" style={{ width: "max-content" }}>
-              {[...singleProducts, ...singleProducts].map((product, i) => (
-                <div
-                  key={`${product.name}-${i}`}
-                  className="w-72 shrink-0 mx-3 bg-background rounded-2xl shadow-sm border border-border/40 hover:shadow-md transition-shadow flex flex-col overflow-hidden group"
-                  data-testid={i < singleProducts.length ? `card-single-product-${i}` : undefined}
-                >
-                  <div className="w-full aspect-[3/4] bg-muted/30 overflow-hidden">
-                    <img
-                      src={product.image}
-                      alt={product.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                    />
-                  </div>
-                  <div className="p-6 flex flex-col flex-1">
-                    <span className="text-[10px] uppercase tracking-widest text-muted-foreground mb-1">{product.tag} · {product.volume}</span>
-                    <h4 className="font-serif text-xl text-foreground mb-1">{product.name}</h4>
-                    <p className="text-sm text-muted-foreground mb-4 flex-1">{product.subtitle}</p>
-                    <div className="flex items-center justify-between pt-4 border-t border-border/40">
-                      <span className="font-serif text-2xl text-foreground">€{product.price}</span>
-                      <Button size="sm" variant="outline" className="rounded-full text-xs h-8 px-4 border-border hover:bg-primary/5">
-                        Add To Cart
-                      </Button>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Hero Ingredients Section */}
+      {/* 4 — Hero Ingredients */}
       <section className="py-24 md:py-32 bg-card" data-testid="section-ingredients">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16 md:mb-24">
@@ -464,7 +376,6 @@ export default function Home() {
               Every GlowBarrier set is built on a minimal stack of clinically-studied barrier-support ingredients.
             </p>
           </div>
-
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { icon: Droplet, name: "Ceramides", desc: "Rebuilds and strengthens the skin's protective barrier." },
@@ -482,17 +393,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why GlowBarrier */}
+      {/* 5 — Why GlowBarrier */}
       <section id="why" className="py-24 md:py-32 bg-primary/5">
         <div className="max-w-7xl mx-auto px-6 mb-20">
           <div className="text-center mb-20">
             <h2 className="font-serif text-[clamp(2rem,4vw,3.5rem)] text-foreground">Why GlowBarrier?</h2>
           </div>
-          
           <div className="grid grid-cols-2 md:grid-cols-3 gap-x-12 gap-y-16">
             {[
               { icon: FlaskConical, title: "Personalized matching", desc: "Sets tailored to your specific skin concern." },
-              { icon: ListOrdered, title: "Minimal 3-steps", desc: "No complicated routines. Just what works." },
+              { icon: ListOrdered, title: "3-Step Routine", desc: "No complicated routines. Just what works." },
               { icon: Shield, title: "Barrier-support", desc: "Ingredients focused on skin recovery." },
               { icon: Heart, title: "For sensitive skin", desc: "Dermatologically tested gentle formulas." },
               { icon: CheckCircle, title: "Non-comedogenic", desc: "Hydrating but won't clog your pores." },
@@ -500,14 +410,14 @@ export default function Home() {
             ].map((feature, i) => (
               <div key={i} className="flex flex-col items-start md:items-center md:text-center">
                 <feature.icon className="w-8 h-8 text-primary mb-6" strokeWidth={1.5} />
-                <h4 className="font-serif text-xl mb-3 text-foreground">{feature.title}</h4>
+                <h4 className="font-serif text-xl mb-3 text-foreground whitespace-nowrap">{feature.title}</h4>
                 <p className="text-muted-foreground leading-relaxed">{feature.desc}</p>
               </div>
             ))}
           </div>
         </div>
 
-        {/* Feature Ticker */}
+        {/* Running ticker */}
         <div className="w-full overflow-hidden bg-primary text-primary-foreground py-4">
           <div className="flex whitespace-nowrap">
             <div className="animate-marquee inline-flex shrink-0 whitespace-nowrap text-sm font-medium tracking-wide gap-0">
@@ -520,20 +430,25 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Quiz Section */}
+      {/* 6 — Quiz CTA */}
       <section className="py-24 md:py-32 px-6 bg-background">
         <div className="max-w-4xl mx-auto rounded-3xl bg-accent p-12 md:p-20 text-center">
           <h2 className="font-serif text-[clamp(2rem,3vw,3rem)] mb-6 text-foreground">Need help finding your match?</h2>
           <p className="text-lg md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed">
             Take our 30-second skin quiz and get matched with the right skincare set based on your skin concerns.
           </p>
-          <Button size="lg" variant="outline" className="rounded-full px-10 h-14 text-lg border-primary/20 hover:bg-primary/5 bg-transparent" onClick={() => setIsQuizOpen(true)} data-testid="button-mid-quiz">
+          <Button
+            size="lg"
+            className="rounded-full px-10 h-14 text-lg bg-background text-foreground border border-foreground/25 shadow-sm hover:bg-muted/60"
+            onClick={() => setIsQuizOpen(true)}
+            data-testid="button-mid-quiz"
+          >
             Find My Match
           </Button>
         </div>
       </section>
 
-      {/* Social Proof */}
+      {/* 7 — Reviews */}
       <section className="pt-16 pb-24 md:pb-32 bg-card">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col items-center mb-16 md:mb-24">
@@ -544,12 +459,11 @@ export default function Home() {
               Early favorites from our growing community
             </h2>
           </div>
-          
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { text: "My skin finally felt calm after simplifying my routine. The redness went down in days.", author: "Sofia M.", location: "Copenhagen" },
-              { text: "I stopped layering random products and found a routine that actually worked for my dry sensitive skin. A lifesaver.", author: "Laura K.", location: "Amsterdam" },
-              { text: "The calming serum became my favorite product within weeks. My skin looks completely different.", author: "Marta B.", location: "Berlin" }
+              { text: "My skin finally felt calm after simplifying my routine. The redness went down in days.", author: "Sofia M.", location: "Berlin" },
+              { text: "I stopped layering random products and found a routine that actually worked for my dry sensitive skin. A lifesaver.", author: "Laura K.", location: "Hamburg" },
+              { text: "The calming serum became my favorite product within weeks. My skin looks completely different.", author: "Marta B.", location: "Munich" }
             ].map((testimonial, i) => (
               <div key={i} className="bg-background rounded-2xl p-10 md:p-12 shadow-sm border border-border/30">
                 <div className="flex text-primary mb-6">
@@ -569,9 +483,9 @@ export default function Home() {
       {/* Final CTA */}
       <section className="relative min-h-[70vh] flex flex-col justify-end py-24 md:py-32 px-6 text-center text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="/images/final_cta_protagonist.png" 
-            alt="Glowing healthy skin" 
+          <img
+            src="/images/final_cta_protagonist.png"
+            alt="Glowing healthy skin"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
@@ -605,7 +519,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        
+
         <div className="max-w-7xl mx-auto px-6 py-20 border-b border-background/10">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8">
             <div className="col-span-1">
@@ -614,7 +528,6 @@ export default function Home() {
                 Personalized barrier-support skincare for sensitive, stressed skin.
               </p>
             </div>
-            
             <div className="col-span-1 flex flex-col gap-4">
               <h4 className="font-medium text-background mb-2">Support</h4>
               <a href="#" className="text-sm text-background/60 hover:text-background transition-colors w-fit">Contact Us</a>
@@ -622,7 +535,6 @@ export default function Home() {
               <a href="#" className="text-sm text-background/60 hover:text-background transition-colors w-fit">FAQ</a>
               <a href="#" className="text-sm text-background/60 hover:text-background transition-colors w-fit">Shipping & Returns</a>
             </div>
-
             <div className="col-span-1 flex flex-col gap-4">
               <h4 className="font-medium text-background mb-2">Company</h4>
               <a href="#" className="text-sm text-background/60 hover:text-background transition-colors w-fit">About GlowBarrier</a>
@@ -630,7 +542,6 @@ export default function Home() {
               <a href="#" className="text-sm text-background/60 hover:text-background transition-colors w-fit">Privacy Policy</a>
               <a href="#" className="text-sm text-background/60 hover:text-background transition-colors w-fit">Terms</a>
             </div>
-
             <div className="col-span-1 flex flex-col gap-4">
               <h4 className="font-medium text-background mb-2">Follow</h4>
               <a href="#" className="text-sm text-background/60 hover:text-background transition-colors flex items-center gap-2 w-fit">
@@ -657,7 +568,6 @@ export default function Home() {
             <span className="hidden lg:block text-background/20">•</span>
             <div className="flex items-center gap-2"><RotateCcw className="w-4 h-4" /><span className="text-xs uppercase tracking-wider">30-Day Returns</span></div>
           </div>
-          
           <div className="flex justify-center text-sm opacity-60 font-light tracking-wide text-background text-center">
             <p>© 2025 GlowBarrier Skincare. All rights reserved.</p>
           </div>
@@ -667,7 +577,7 @@ export default function Home() {
       {/* Mobile Sticky CTA */}
       <AnimatePresence>
         {isScrolled && (
-          <motion.div 
+          <motion.div
             initial={{ y: 100 }} animate={{ y: 0 }} exit={{ y: 100 }}
             className="fixed bottom-0 left-0 right-0 p-4 bg-background/95 backdrop-blur-md border-t border-border/50 z-40 md:hidden"
           >

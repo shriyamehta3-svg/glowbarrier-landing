@@ -1,0 +1,47 @@
+1. Hero CTA button
+Change the primary CTA button text from "Shop Barrier Repair Set" to "Shop Skincare Sets"
+2. Remove the individual products section
+Remove the entire "Also Available Individually" section including the horizontal product carousel showing individual items (Gentle Cleanser €28, etc). Remove it completely — do not replace it with anything.
+3. Fix duplicate benefit bullets
+The "Why This Set Works" checklist bullets are currently identical across all three product sets. Update them as follows:
+Barrier Repair Set — Why This Set Works:
+
+Rebuilds and strengthens a compromised skin barrier
+Reduces tightness and irritation after cleansing
+Ceramides and panthenol work together for repair
+Designed for daily use without overloading skin
+
+Hydration Set — Why This Set Works:
+
+Deep hydration for dry, flaky, and reactive skin
+Fragrance-free formula safe for sensitive skin
+Squalane and glycerin lock moisture without heaviness
+Calms redness and discomfort throughout the day
+
+Clarifying Set — Why This Set Works:
+
+Calms active breakouts without stripping skin
+Non-comedogenic — won't block pores
+Niacinamide reduces redness and balances skin tone
+Gentle enough for over-exfoliated and reactive skin
+
+4. Fix broken text wrap in Why GlowBarrier section
+"Minimal 3-steps" is wrapping awkwardly on mobile. Fix so the full phrase stays on one line. If needed, change the text to "3-Step Routine" which is shorter and won't wrap.
+5. Increase visual weight of the quiz CTA button
+The "Find My Match" button is currently an outline/ghost button and is too visually weak. Give it a filled background using the same light beige/warm grey tone used in the card background, with a clearly visible dark border. It should stand out more than it currently does without competing with the primary "Add To Cart" buttons.
+6. Update review locations to German cities
+Change the reviewer locations from non-German cities to German cities. Use Berlin, Hamburg, Munich, or Frankfurt. Keep the reviewer names and review text the same — only change the city labels.
+7. Confirm and fix page scroll order
+The correct section order from top to bottom should be:
+
+Hero
+Problem / Skin Concern cards (Damaged Skin Barrier, Dry & Sensitive, Acne & Irritated)
+Product Sets (Barrier Repair Set, Hydration Set, Clarifying Set)
+Individual ingredients section
+Why GlowBarrier section
+Quiz CTA
+Reviews
+Footer
+
+If the current order does not match this, reorder the sections to match exactly.
+Do not add anything new. Do not change the visual design, colours, fonts, or layout beyond what is specified above. Only make these seven changes.
